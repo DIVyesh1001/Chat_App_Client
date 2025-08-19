@@ -1,0 +1,78 @@
+.messageBox {
+	background: #F3F3F3;
+	border-radius: 18px;
+	padding: 8px 14px;
+	color: white;
+	display: inline-block;
+	max-width: 80%;
+	box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.messageText {
+	width: 100%;
+	letter-spacing: 0;
+	float: left;
+	font-size: 1rem;
+	word-wrap: break-word;
+}
+
+.messageText img {
+	vertical-align: middle;
+}
+
+.messageContainer {
+	display: flex;
+	justify-content: flex-end;
+	padding: 0 5%;
+	margin-top: 4px;
+}
+
+.sentText {
+	display: flex;
+	align-items: center;
+	font-family: Inter, Helvetica, Arial, sans-serif;
+	color: var(--text-muted);
+	letter-spacing: 0.3px;
+	font-size: 0.85rem;
+}
+
+.pl-10 {
+	padding-left: 10px;
+}
+
+.pr-10 {
+	padding-right: 10px;
+}
+
+.justifyStart {
+	justify-content: flex-start;
+}
+
+.justifyEnd {
+	justify-content: flex-end;
+}
+
+.colorWhite {
+	color: white;
+}
+
+.colorDark {
+	color: #111827;
+}
+
+.backgroundBlue {
+	background: linear-gradient(135deg, #3b82f6, #2563eb);
+}
+
+.backgroundLight {
+	background: #f3f4f6;
+}
+
+/* Tail-like radii for alignment */
+.justifyEnd .messageBox {
+	border-top-right-radius: 6px;
+}
+
+.justifyStart .messageBox {
+	border-top-left-radius: 6px;
+}

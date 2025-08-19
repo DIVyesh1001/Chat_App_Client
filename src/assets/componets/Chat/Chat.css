@@ -1,0 +1,41 @@
+
+.outerContainer {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100dvh;
+	padding: 1rem;
+}
+
+.container {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	border-radius: 16px;
+	height: 80vh;
+	width: min(900px, 95vw);
+	background: var(--surface-100);
+	border: 1px solid var(--surface-200);
+	backdrop-filter: blur(10px);
+	-webkit-backdrop-filter: blur(10px);
+	box-shadow: var(--shadow-strong);
+}
+
+@media (min-width: 320px) and (max-width: 480px) {
+	.outerContainer {
+		height: 100%;
+		padding: 0;
+	}
+
+	.container {
+		width: 100%;
+		height: calc(100dvh - 0px);
+		border-radius: 0;
+	}
+}
+
+@media (min-width: 480px) and (max-width: 1200px) {
+	.container {
+		width: 80%;
+	}
+}

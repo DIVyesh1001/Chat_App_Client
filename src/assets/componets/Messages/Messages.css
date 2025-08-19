@@ -1,0 +1,8 @@
+.messages {
+	padding: 1rem;
+	overflow: auto;
+	flex: auto;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}

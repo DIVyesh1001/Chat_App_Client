@@ -1,0 +1,43 @@
+.form {
+	display: flex;
+	border-top: 1px solid var(--surface-200);
+	background: transparent;
+}
+
+.input {
+	border: 1px solid transparent;
+	border-radius: 0 0 0 16px;
+	background: transparent;
+	color: var(--text-strong);
+	padding: 1rem;
+	width: 80%;
+	font-size: 1rem;
+}
+
+input::placeholder{
+	color: var(--text-muted);
+}
+
+input:focus, textarea:focus, select:focus{
+	outline: none;
+	border-color: var(--surface-200);
+}
+
+.sendButton {
+	color: #fff !important;
+	text-transform: uppercase;
+	letter-spacing: 0.4px;
+	background-image: linear-gradient(135deg, var(--primary-500), var(--primary-600));
+	padding: 0 1.25rem;
+	display: inline-block;
+	border: none;
+	width: 20%;
+	border-radius: 0 0 16px 0;
+	font-weight: 700;
+	cursor: pointer;
+	transition: filter 150ms ease;
+}
+
+.sendButton:hover{
+	filter: brightness(1.05);
+}
